@@ -15,9 +15,6 @@
   4. 主任务标签 grade3 三档；主方案 = split_group，split_random 作为"虚高对照"
   5. class_weight="balanced"（A 占 80%，不用它模型全猜 A 就有 80% 准确率）
 
-运行（任意目录下都可）：
-  "D:/anaconda/envs/torch/python.exe" D:/project/scripts/baseline_svm.py
-  "D:/anaconda/envs/torch/python.exe" D:/project/scripts/baseline_svm.py --rebuild   # 强制重提特征
 
 产物：
   data/processed/features_baseline.npz        特征缓存（换分类器秒开）
@@ -57,7 +54,7 @@ matplotlib.use("Agg")
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
-# ----------------------------- 配置（全部固定，写进报告） -----------------------------
+# ----------------------------- 配置--------------------------
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
 CACHE_IMG = PROC / "cache_512"
