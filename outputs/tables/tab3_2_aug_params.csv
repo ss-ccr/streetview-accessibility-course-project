@@ -1,0 +1,7 @@
+﻿增强方式,参数,使用范围,依据
+RandomResizedCrop,"scale=(0.65,1.0), ratio=(0.85,1.18)",训练,拍摄距离不一致
+RandomHorizontalFlip,p=0.5,训练,路面纹理无左右语义（横坡回归除外）
+RandomRotation,±10°,训练,手持拍摄轻微倾斜
+ColorJitter,b=.25 c=.25 s=.10 h=.02,训练,曝光差异；色相弱化以保颜色线索
+VerticalFlip / 大角度旋转,不使用,—,破坏天空在上、路面在下的构图先验
+Blur / Noise / Occlusion,不使用,—,与第 6 节鲁棒性实验自变量冲突

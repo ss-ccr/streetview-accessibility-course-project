@@ -1,0 +1,21 @@
+{
+  "n_label_rows": 514,
+  "n_missing_cells": 0,
+  "n_dup_filename": 0,
+  "n_decode_fail": 0,
+  "orientation_counts": {
+    "1": 514
+  },
+  "n_with_datetime": 0,
+  "n_md5_dup_groups": 0,
+  "n_md5_dup_images": 0,
+  "n_images_final": 514,
+  "n_excluded_macosx_dirs": 3,
+  "n_excluded_non_image_files": 0,
+  "class_dist": {
+    "A": 412,
+    "B": 82,
+    "C": 14,
+    "D": 6
+  }
+}

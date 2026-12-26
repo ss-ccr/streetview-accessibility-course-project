@@ -1,0 +1,49 @@
+# 原始图像太大，不放进仓库
+data/raw/imagery/
+__MACOSX/
+._*
+
+# 模型、缓存和报告等大文件
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.npz
+*.npy
+*.zip
+*.7z
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+outputs.zip
+best_resnet18.pth
+
+# 缓存图除外，跑代码要用
+!data/processed/cache_512/
+!data/processed/cache_512/*.jpg
+
+# 图表
+outputs/figures/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# 内部写作指引，不提交
+docs/第二节_第三节_写作与代码指引.md
+
+# 系统和编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

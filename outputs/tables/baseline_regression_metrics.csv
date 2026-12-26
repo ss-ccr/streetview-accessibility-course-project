@@ -1,0 +1,10 @@
+﻿target,model,MAE,RMSE,R2
+width,Baseline(Mean),1.4441,1.5774,-0.3274
+width,Ridge,0.8385,1.0771,0.3811
+width,RandomForest,0.9902,1.155,0.2883
+running_slope,Baseline(Mean),2.0391,3.2439,-0.0033
+running_slope,Ridge,2.378,3.2238,0.0091
+running_slope,RandomForest,2.1498,3.1941,0.0273
+cross_slope,Baseline(Mean),1.5205,2.1653,-0.0375
+cross_slope,Ridge,1.864,2.4905,-0.3726
+cross_slope,RandomForest,1.4958,2.1787,-0.0504

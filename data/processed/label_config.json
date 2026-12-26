@@ -1,0 +1,15 @@
+{
+  "label_map_3class": {
+    "A": "A(理想)",
+    "B": "B(达标)",
+    "C": "C+(不达标)",
+    "D": "C+(不达标)",
+    "E": "C+(不达标)"
+  },
+  "non_feature_cols": [
+    "width_px",
+    "height_px",
+    "latitude",
+    "longitude"
+  ]
+}

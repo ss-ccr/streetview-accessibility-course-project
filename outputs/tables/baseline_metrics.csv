@@ -1,0 +1,9 @@
+﻿scheme,model,subset,n,accuracy,macro_f1,f1_A,f1_B,f1_C+
+random,majority,val,77,0.8052,0.2974,0.8921,0.0,0.0
+random,majority,test,78,0.7949,0.2952,0.8857,0.0,0.0
+random,svm,val,77,0.5065,0.3617,0.6465,0.3333,0.1053
+random,svm,test,78,0.5128,0.3525,0.6667,0.2857,0.1053
+group,majority,val,22,0.6364,0.2593,0.7778,0.0,0.0
+group,majority,test,147,0.7687,0.2897,0.8692,0.0,0.0
+group,svm,val,22,0.4545,0.3644,0.5217,0.5714,0.0
+group,svm,test,147,0.4626,0.3227,0.6111,0.2963,0.0606

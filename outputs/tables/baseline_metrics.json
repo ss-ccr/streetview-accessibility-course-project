@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "seed": 42,
+    "img_size": 128,
+    "C_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "feature_dim": 8236,
+    "features": "RGB 32bin×3 + HOG(9bin,8×8cell,2×2block) + uniform LBP 2×2grid",
+    "label": "grade3 三档",
+    "main_scheme": "group",
+    "data_entry": "data/processed/labels.csv + cache_512/",
+    "discipline": "C 只在 val 选，test 只评一次；元数据不入模；class_weight=balanced",
+    "versions": {
+      "cv2": "5.0.0",
+      "pandas": "3.0.6",
+      "numpy": "2.4.6",
+      "matplotlib": "3.11.2",
+      "python": "3.11.17"
+    }
+  },
+  "summary": [
+    {
+      "scheme": "random",
+      "split_col": "split_random",
+      "n_train": 359,
+      "n_val": 77,
+      "n_test": 78,
+      "best_C": 0.01,
+      "val_macro_f1_at_best_C": 0.3617,
+      "majority_class": "A(理想)",
+      "test_macro_f1_majority": 0.2952,
+      "test_macro_f1_svm": 0.3525,
+      "test_accuracy_svm": 0.5128
+    },
+    {
+      "scheme": "group",
+      "split_col": "split_group",
+      "n_train": 345,
+      "n_val": 22,
+      "n_test": 147,
+      "best_C": 0.01,
+      "val_macro_f1_at_best_C": 0.3644,
+      "majority_class": "A(理想)",
+      "test_macro_f1_majority": 0.2897,
+      "test_macro_f1_svm": 0.3227,
+      "test_accuracy_svm": 0.4626
+    }
+  ],
+  "metrics": [
+    {
+      "scheme": "random",
+      "model": "majority",
+      "subset": "val",
+      "n": 77,
+      "accuracy": 0.8052,
+      "macro_f1": 0.2974,
+      "f1_A": 0.8921,
+      "f1_B": 0.0,
+      "f1_C+": 0.0,
+      "confusion": [
+        [
+          62,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "scheme": "random",
+      "model": "majority",
+      "subset": "test",
+      "n": 78,
+      "accuracy": 0.7949,
+      "macro_f1": 0.2952,
+      "f1_A": 0.8857,
+      "f1_B": 0.0,
+      "f1_C+": 0.0,
+      "confusion": [
+        [
+          62,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "scheme": "random",
+      "model": "svm",
+      "subset": "val",
+      "n": 77,
+      "accuracy": 0.5065,
+      "macro_f1": 0.3617,
+      "f1_A": 0.6465,
+      "f1_B": 0.3333,
+      "f1_C+": 0.1053,
+      "confusion": [
+        [
+          32,
+          16,
+          14
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "scheme": "random",
+      "model": "svm",
+      "subset": "test",
+      "n": 78,
+      "accuracy": 0.5128,
+      "macro_f1": 0.3525,
+      "f1_A": 0.6667,
+      "f1_B": 0.2857,
+      "f1_C+": 0.1053,
+      "confusion": [
+        [
+          34,
+          15,
+          13
+        ],
+        [
+          6,
+          5,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "scheme": "group",
+      "model": "majority",
+      "subset": "val",
+      "n": 22,
+      "accuracy": 0.6364,
+      "macro_f1": 0.2593,
+      "f1_A": 0.7778,
+      "f1_B": 0.0,
+      "f1_C+": 0.0,
+      "confusion": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "scheme": "group",
+      "model": "majority",
+      "subset": "test",
+      "n": 147,
+      "accuracy": 0.7687,
+      "macro_f1": 0.2897,
+      "f1_A": 0.8692,
+      "f1_B": 0.0,
+      "f1_C+": 0.0,
+      "confusion": [
+        [
+          113,
+          0,
+          0
+        ],
+        [
+          26,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "scheme": "group",
+      "model": "svm",
+      "subset": "val",
+      "n": 22,
+      "accuracy": 0.4545,
+      "macro_f1": 0.3644,
+      "f1_A": 0.5217,
+      "f1_B": 0.5714,
+      "f1_C+": 0.0,
+      "confusion": [
+        [
+          6,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "scheme": "group",
+      "model": "svm",
+      "subset": "test",
+      "n": 147,
+      "accuracy": 0.4626,
+      "macro_f1": 0.3227,
+      "f1_A": 0.6111,
+      "f1_B": 0.2963,
+      "f1_C+": 0.0606,
+      "confusion": [
+        [
+          55,
+          39,
+          19
+        ],
+        [
+          9,
+          12,
+          5
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ]
+    }
+  ]
+}

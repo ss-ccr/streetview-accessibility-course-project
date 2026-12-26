@@ -1,0 +1,11 @@
+type,level,f1,acc
+brightness,light,0.3273,0.6871
+brightness,heavy,0.3725,0.6871
+contrast,light,0.3497,0.6735
+contrast,heavy,0.3142,0.4966
+blur,light,0.3479,0.6871
+blur,heavy,0.2938,0.4694
+noise,light,0.3444,0.6803
+noise,heavy,0.3613,0.6395
+occlusion,light,0.325,0.7483
+occlusion,heavy,0.398,0.7483
