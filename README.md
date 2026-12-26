@@ -24,11 +24,12 @@ python scripts/robust.py               # 扰动鲁棒性测试
 
 ## 目录
 
-- `scripts/` 各章实验脚本
-- `docs/data.ipynb` 数据处理、标注审计、划分与增强过程
-- `outputs/tables/` 全部指标、逐样本预测和审计表
-- `data/processed/` 标签、划分清单和 512 缓存图
-- `data/raw/` 数据集自带的属性表和标注协议
+- `scripts/` 实验脚本：`baseline_svm.py`（颜色/HOG/LBP + LinearSVC 传统基线）、`baseline_regression.py`（特征回归对照）、`resnet18_finetune.py`（ResNet18 微调）、`error_wall.py`（错误样本墙）、`robust.py`（扰动鲁棒性测试）
+- `docs/` `data.ipynb`，数据处理、标注审计、划分与增强的过程
+- `outputs/tables/` 实验结果表：`baseline_metrics.csv/json`、`baseline_compare.csv`、`baseline_preds.csv`、`baseline_regression_metrics.csv`、`robustness_results.csv`、`error_wall_list.csv`，以及 `tab2_*`、`tab3_*` 开头的数据审计、类别分布、划分统计和增强参数表
+- `data/processed/` `labels.csv` 主表和 `label_config.json`、`index.csv`，`splits_group.csv` / `splits_random.csv` 两套划分，`dup_report.json` / `near_dup_pairs.csv` 重复图像检查结果；`cache_512/` 放跑代码要用的 512 缓存图
+- `data/raw/` `summary_attributes.csv` 属性表和 `ground_truth_protocol/docs/ground_truth_protocol.md` 标注协议，都是数据集自带的；原始高分辨率图像不在这里
+- 根目录 `README.md`、`requirements.txt`、`.gitignore`
 
 ## 几点说明
 
